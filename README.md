@@ -82,7 +82,5 @@ This catalog documents the analytical views exposed in the `gold` schema of the 
 
 
 
-- **Commit directly in the browser or via CLI:** Create `docs/data_catalog.md`, paste the Markdown above, and commit to `main`.
-- **Keep types honest:** If you ever alter `silver.crm_sales_details` or `gold.fact_sales` column types, update `docs/data_catalog.md` in the same PR—or generate a drift check from `INFORMATION_SCHEMA.COLUMNS` / `sys.dm_exec_describe_first_result_set`.
 
 
