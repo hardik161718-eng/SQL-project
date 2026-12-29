@@ -4,6 +4,8 @@ A my-sql based project based on data warehousing
 <img width="782" height="472" alt="image" src="https://github.com/user-attachments/assets/82588ab7-8f95-4ff8-8962-f45c36c6de97" />
 
 <img width="961" height="398" alt="image" src="https://github.com/user-attachments/assets/7a88cd27-357b-49c3-9c05-68da4ab7c5d8" />
+
+
 # Gold Layer Data Catalog
 
 This catalog documents the analytical views exposed in the `gold` schema of the SQL Server data warehouse.
@@ -73,23 +75,12 @@ This catalog documents the analytical views exposed in the `gold` schema of the 
 | `price` | `DECIMAL(18,2)` | Yes | Unit price at the time of sale (verify against `INT` if your silver DDL uses integers). |
 ````[cite: 2]
 
----
 
-## Optional: `README.md` Overview Table
 
-Add a compact index to your root `README.md` so visitors find the catalog immediately:
 
-```markdown
-| Gold Object | Type | Grain | Documentation |
-| :--- | :--- | :--- | :--- |
-| `gold.dim_customers` | View | 1 row / customer | [Data Catalog](docs/data_catalog.md#1-golddim_customers) |
-| `gold.dim_products` | View | 1 row / active product | [Data Catalog](docs/data_catalog.md#2-golddim_products) |
-| `gold.fact_sales` | View | 1 row / order line | [Data Catalog](docs/data_catalog.md#3-goldfact_sales) |
-```
 
----
 
-## Quick GitHub Tips
+
 
 - **Commit directly in the browser or via CLI:** Create `docs/data_catalog.md`, paste the Markdown above, and commit to `main`.
 - **Keep types honest:** If you ever alter `silver.crm_sales_details` or `gold.fact_sales` column types, update `docs/data_catalog.md` in the same PR—or generate a drift check from `INFORMATION_SCHEMA.COLUMNS` / `sys.dm_exec_describe_first_result_set`.
